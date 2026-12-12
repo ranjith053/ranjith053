@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Ranjith Gopinath</h1>
-<h3 align="center">⚡ Senior AI/ML Engineer · LLMs · RAG · AI Agents · NLP · MLOps ⚡</h3>
+<h3 align="center">⚡ Senior AI Python Developer · LLMs · RAG · AI Agents · NLP · MLOps ⚡</h3>
 
 <p align="center">
   <a href="mailto:ranjithgopinath878@gmail.com">📧 ranjithgopinath878@gmail.com</a> &nbsp;·&nbsp;
@@ -9,15 +9,11 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open_to-C2C_Contracts_Only-30D158?style=for-the-badge" alt="Open to C2C contracts only" />
-</p>
-
-<p align="center">
   <img src="https://komarev.com/ghpvc/?username=ranjith053&label=Profile%20Views&color=0e75b6&style=flat" alt="ranjith053" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Senior+AI%2FML+Engineer+%F0%9F%A4%96;LLMs+%7C+RAG+%7C+LangGraph+%7C+CrewAI+%F0%9F%A7%A0;Prudential+%7C+Pfizer+%7C+Honeywell+%F0%9F%92%BC;Open+to+C2C+Contracts+%F0%9F%A4%9D;Shipping+in+Production+Since+2018+%F0%9F%94%A5" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Senior+AI+Python+Developer+%F0%9F%A4%96;LLMs+%7C+RAG+%7C+LangGraph+%7C+AI+Agents+%F0%9F%A7%A0;EY+%7C+Python+%7C+NLP+%7C+MLOps+%F0%9F%92%BC;Shipping+Production+AI+Since+2018+%F0%9F%94%A5" alt="Typing SVG" />
 </p>
 
 ---
@@ -26,26 +22,22 @@
 
 > *Production AI, from prototype to deployment.* 🔥
 
-I'm a **Senior AI/ML Engineer** with about **7 years** of experience building machine learning, NLP, LLM and RAG systems for **financial services, healthcare and life sciences, and enterprise technology**. I work across the full lifecycle: data pipelines, model development, retrieval, agent workflows, evaluation, MLOps and production APIs. I'm also the **sole developer** of two live mobile apps. 📲
+I'm a **Senior AI Python Developer at EY** since **November 1, 2026**, with about **7 years** of experience building machine learning, NLP, LLM and RAG systems for **financial services, healthcare and life sciences, and enterprise technology**. I work across the full lifecycle: data pipelines, model development, retrieval, agent workflows, evaluation, MLOps and production APIs. I'm also the **sole developer** of two live mobile apps. 📲
 
-- 🏢 **Sr. AI/ML Engineer @ Prudential Financial** (Dec 2025 – Present)
-- 🤝 **Open to C2C (Corp-to-Corp) contract roles only**: Sr. AI/ML, GenAI / LLM and NLP Engineer
+- 🏢 **Senior AI Python Developer @ EY** (Nov 1, 2026 – Present)
+- 🐍 Building Python-based AI/ML, LLM, RAG, NLP and production engineering solutions
 - 📍 Long Beach, CA · Remote, hybrid or onsite
 - 📄 Two research publications on Zenodo
 - 🚀 Live apps on the App Store and Google Play, built and shipped solo
-
-> **Recruiters and vendors:** please email the JD, end client, location, duration and C2C rate to **ranjithgopinath878@gmail.com**. W2, 1099 and full-time roles aren't a fit right now.
 
 ---
 
 ## 💼 Experience
 
-### 🔷 Sr. AI/ML Engineer — **Prudential Financial** *(Dec 2025 – Present · Newark, NJ)*
-- 🧠 Lead enterprise AI/ML solutions for document intelligence and workflow automation in financial services
-- 🔍 Build production **RAG pipelines**: ingestion, chunking, embeddings, metadata filtering and grounded generation
-- 🤖 Design multi-step **AI agent workflows** with LangGraph and CrewAI
-- 📈 Run **MLOps / LLMOps** with MLflow for experiment tracking, model versioning and controlled promotion
-- 🔐 Enforce PII controls and audit logging across LLM workflows
+### 🔷 Senior AI Python Developer — **EY** *(Nov 1, 2026 – Present)*
+- 🧠 Build enterprise AI/ML solutions with Python, NLP, LLMs and RAG
+- 🔍 Develop production retrieval, agent and evaluation workflows
+- 📈 Apply MLOps / LLMOps practices for reliable AI delivery
 
 ### 🔶 ML Engineer — **Pfizer** *(Feb 2025 – Nov 2025 · New York, NY)*
 - 💊 Built ML and NLP solutions on healthcare and life-sciences data: entity extraction, text classification and summarization
@@ -185,8 +177,8 @@ I'm a **Senior AI/ML Engineer** with about **7 years** of experience building ma
 ---
 
 <p align="center">
-  🤝 <b>Open to C2C contract opportunities in AI/ML and Generative AI.</b> 🤝<br/>
-  📧 <a href="mailto:ranjithgopinath878@gmail.com?subject=C2C%20Opportunity">ranjithgopinath878@gmail.com</a> · 📞 +1 (562) 336-6647
+  🏢 <b>Senior AI Python Developer at EY · Building production AI systems with Python, LLMs, RAG and AI agents.</b><br/>
+  📧 <a href="mailto:ranjithgopinath878@gmail.com">ranjithgopinath878@gmail.com</a> · 📞 +1 (562) 336-6647
 </p>
 
 <p align="center">
